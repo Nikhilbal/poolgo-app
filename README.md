@@ -1,38 +1,44 @@
-# 🚗 PoolGo – Ride Sharing App
+🚗 PoolGo
 
-PoolGo is a mobile ride-sharing application built using React Native and Expo, designed to connect riders and drivers for efficient and affordable travel.
+Smart AI-Powered Carpooling for Everyday Travel
 
-## 🔥 Features
+PoolGo is an AI-powered carpooling mobile application designed to make daily commuting smarter, cheaper, and more efficient. The platform connects people traveling on similar routes, helping users share rides, reduce travel costs, minimize traffic congestion, and support eco-friendly transportation.
 
-* 📍 Search rides with pickup & drop locations
-* 🚘 Offer & join rides
-* 🔐 OTP-based mobile login
-* 🪪 KYC verification for drivers
-* 🗺️ Location-based suggestions
-* 💺 Seat selection & pricing
-* 📜 Ride history & bookings
+Built especially for urban commuters like students, IT employees, and job seekers, PoolGo uses intelligent ride matching and real-time navigation to provide a seamless shared travel experience.
 
-## 🛠 Tech Stack
+✨ Features
+🤖 AI-based smart ride matching
+📍 Real-time Google Maps navigation & live tracking
+🚗 Ride request & acceptance system
+🔐 OTP-based secure ride start
+⏱️ ETA and traffic-aware route optimization
+💰 AI-powered fare calculation
+👥 Nearby ride giver & vehicle detection
+📱 Rider & Driver modes
+💳 Wallet & digital payment integration
+🛡️ Safety features including SOS & trip sharing
+📜 Ride history & booking management
+🎁 Referral & rewards system
+🛠️ Tech Stack
+Frontend
+React Native
+Expo
+Redux Toolkit
+Backend
+Node.js
+Express.js
+Database
+PostgreSQL
+PostGIS
+APIs & Services
+Google Maps Platform APIs
+Firebase Authentication
+Razorpay
+Socket.io
+🎯 Vision
 
-* React Native (Expo)
-* Redux Toolkit
-* Node.js (Backend)
-* REST APIs
+Our vision is to build a smarter and more connected commuting ecosystem where people can travel together safely, affordably, and efficiently using AI-powered shared mobility.
 
-## 🚀 Installation
+🚀 Status
 
-```bash
-git clone https://github.com/YOUR_USERNAME/poolgo-app.git
-cd poolgo-app
-npm install
-npx expo start
-```
-
-## 📱 Demo
-
-Scan QR using Expo Go
-
-## 👨‍💻 Author
-
-Nikhil
-# poolgo-app
+PoolGo is currently under active development as a real-world MVP focused on smart ride sharing and AI-powered commuting solutions.
